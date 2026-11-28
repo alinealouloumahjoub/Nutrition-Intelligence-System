@@ -1,17 +1,17 @@
-# 🥗 Nutrition Intelligence System
+# Nutrition Intelligence System
 ## NutriScore & Macro-Predictor
 ### Predicting the NutriScore label A-E & Predicting Protein, Fat and Sugar Content of Food Products
 
 ---
 
-## 👥 Students
+## Students
 
 - **Aline Aloulou Mahjoub** : NutriScore
 - **Rahma Essaiem** : Macro-Predctor
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 In this project we want to explore how machine learning can be used to analyze nutritional information and help people better understand the food they consume.It focuses on building a nutrition intelligence system composed of two machine learning models
 # NutriScore
 A classification model that predicts the NutriScore label (A, B, C, D, or E) of a food product based on its nutritional values.
@@ -20,7 +20,7 @@ A multi-output regression model that predictes Protein, Fat and Sugar content pe
 
 ---
 
-## 🎯 Problem Statement
+## Problem Statement
 Nowadays, many people don’t pay enough attention to their health because of their busy lives. They often eat fast food or follow unhealthy eating habits without thinking about what their body really needs.
 
 At the same time, some people want to improve their diet but don’t consult nutrition experts. Instead, they follow advice from social media, which is not always reliable or suitable for everyone.
@@ -31,7 +31,7 @@ That’s why we created this **Nutrition Intelligence System**, a tool that help
 
 ---
 
-## 📦 Dataset
+## Dataset
  ### **1. Nutriscore**
 
 | Property | Detail |
@@ -58,12 +58,12 @@ Open Food Facts is a collaborative, crowd-sourced database. This means the data 
 | nutrient.csv | Nutrient definitions and units | 474 |
 | food_category.csv | Food category names | 25 |
 
-## ⚠️ Important
+## Important
 Due to size limitations, datasets are not included in this repository.
 
 You can download them here:
 
-🔗 Nutrition Intelligence System Dataset (Google Drive):
+Nutrition Intelligence System Dataset (Google Drive):
 https://drive.google.com/drive/folders/11cHKFzFWUQdnXSP3dMuMZ4D2RpzTqURH?usp=sharing
 
 ### How to use:
@@ -74,7 +74,7 @@ https://drive.google.com/drive/folders/11cHKFzFWUQdnXSP3dMuMZ4D2RpzTqURH?usp=sha
 3. Run notebooks or Streamlit app
 ---
 
-## 🗂️ Repository Structure
+## Repository Structure
 
 ```
 Nutrition-Intelligence-System/
@@ -134,9 +134,9 @@ Nutrition-Intelligence-System/
 
 ---
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
-### Option 1 — pip
+### Option 1 : pip
 
 ```bash
 # 1. Clone the repository
@@ -155,7 +155,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/
 ```
 
-### Option 2 — Conda
+### Option 2 : Conda
 
 ```bash
 conda create -n nutriscore python=3.11
@@ -205,7 +205,7 @@ The app requires nutritional values per 100g of food plus a food category select
 
 ---
 
-### 📊 Results
+### Results
 
 | Model | Accuracy | F1-Macro |
 |-------|----------|----------|
@@ -229,7 +229,7 @@ The app requires nutritional values per 100g of food plus a food category select
 
 ---
 
-### 🧠 Key Technical Decisions
+### Key Technical Decisions
 
 **Why stratified sampling (5,000/grade)?**
 The original dataset is heavily skewed — grade E appears 3× more than grade B. We sampled 5,000 products per grade to build a perfectly balanced training set, preventing the model from systematically favoring majority classes.
@@ -298,7 +298,7 @@ Trains the final selected model (Gradient Boosting with tuned hyperparameters an
 
 ---
 
-### 📊 Results
+### Results
 
 | Model               | Avg R² | Avg MAE | Avg RMSE |
 |--------------------|--------|---------|----------|
@@ -355,7 +355,7 @@ Final Model Performance (Clean corrupted Dataset)
 
 ---
 
-### 🧠 Key Technical Decisions
+### Key Technical Decisions
 
 **multi-output regression** Predicting all 3 targets at once instead of using separate models helps the model learn relationships between the targets and avoids redundancy.
 
